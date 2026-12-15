@@ -1,109 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects | Mihir K.</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&family=Varela+Round&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Mihir Kamat</title>
+  <meta name="description" content="Complete catalog of software engineering, AI/ML, security, and hackathon projects by Mihir Kamat." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <div class="blob"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Mihir Kamat</span>
+      </a>
 
-    <div class="top-bar">
-        <a href="index.html" class="top">Mihir K.</a>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="my projects.html" style="color: #fff;">Projects</a></li>
-            </ul>
-        </nav>
-        <a href="contact.html" class="btn-primary" style="padding: 10px 20px;">Contact</a>
+      <nav id="primary-nav" class="nav-wrap" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="my projects.html" aria-current="page">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm header-cta">Get in touch</a>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <h1 class="page-title">Selected Work</h1>
-
-    <div class="container reveal">
-        <div class="bento-grid">
-            
-            <div class="card" style="grid-column: span 3; position: relative; overflow: hidden;">
-    <div style="position: absolute; top: -50px; right: -50px; width: 150px; height: 150px; background: var(--accent); filter: blur(80px); opacity: 0.5; z-index: 0;"></div>
-    
-    <div style="position: relative; z-index: 1;">
-        <span class="badge" style="color: var(--accent); font-weight: bold; font-size: 14px; margin-bottom: 10px; display: inline-block;">🚀 NEW RELEASE</span>
-        
-        <h2 style="margin: 10px 0; font-size: 36px; text-shadow: 0 0 15px var(--accent-glow);">Lumina Path</h2>
-        
-        <p style="font-size: 16px; max-width: 90%;">
-            An intelligent, high-performance routing and visualization engine. <strong>Lumina Path</strong> leverages optimized algorithms to calculate and display the most efficient navigational vectors in real-time. Built with a focus on seamless user experience.
+  <main>
+    <section class="page-hero">
+      <div class="shell">
+        <h1 class="page-title">Projects</h1>
+        <p class="page-lead">
+          Shipped builds across full-stack platforms, applied AI, security, hackathons, and interactive frontends. Click any card for architecture details and links.
         </p>
-        
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 25px;">
-            <div style="display: flex; gap: 10px;">
-                <span style="font-size: 12px; color: #fff; background: rgba(168, 85, 247, 0.2); border: 1px solid var(--accent); padding: 5px 12px; border-radius: 20px;">React / JS</span>
-                <span style="font-size: 12px; color: #fff; background: rgba(168, 85, 247, 0.2); border: 1px solid var(--accent); padding: 5px 12px; border-radius: 20px;">Algorithms</span>
-                <span style="font-size: 12px; color: #fff; background: rgba(168, 85, 247, 0.2); border: 1px solid var(--accent); padding: 5px 12px; border-radius: 20px;">Data Visualization</span>
-            </div>
-            
-            <div style="display: flex; gap: 15px;">
-                <a href="https://github.com/mihirkamat03/LuminaPath" target="_blank" style="color: var(--sub-text); text-decoration: none; font-weight: bold; font-size: 14px; transition: 0.3s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--sub-text)'">GitHub ↗</a>
-                <a href="https://mihirkamat03.github.io/LuminaPath" target="_blank" style="color: var(--accent); text-decoration: none; font-weight: bold; font-size: 14px; text-shadow: 0 0 8px var(--accent-glow);">View Live ↗</a>
-            </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="toolbar">
+          <div id="filter-pills" class="filter-pills" role="group" aria-label="Filter projects by category"></div>
+
+          <div class="search-wrap">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <label for="project-search" class="sr-only">Search projects</label>
+            <input type="search" id="project-search" class="search-input" placeholder="Search by name or stack..." />
+          </div>
         </div>
+
+        <p id="results-count" class="tabular-nums" style="font-size: 13px; color: var(--text-tertiary); margin-bottom: 20px;">
+          Showing all projects
+        </p>
+
+        <div id="all-projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p class="footer-copy">© 2026 Mihir Kamat. Built for speed and clarity.</p>
+      <div class="social-row">
+        <a href="https://github.com/mihirkamat03" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/mihirkamat" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://instagram.com/mihirkamat_07" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+        </a>
+      </div>
     </div>
-</div>
+  </footer>
 
-            <div class="card" style="grid-column: span 2;">
-                <span style="color: var(--accent); font-weight: bold; font-size: 14px;">01. Featured Project</span>
-                <h2 style="margin: 10px 0;">QuickBite</h2>
-                <p>A high-availability smart cafeteria ecosystem designed to eliminate campus congestion through real-time queue orchestration and a persistent, state-managed cart architecture.</p>
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
-                    <div style="font-size: 12px; color: var(--sub-text); border: 1px solid var(--border); padding: 5px 10px; border-radius: 20px;">HTML • CSS • JS • Firebase</div>
-                    <a href="https://mihirkamat03.github.io/Quick-Bite/" target="_blank" style="color: var(--accent); text-decoration: none; font-weight: bold;">View Live →</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <span style="color: var(--accent); font-weight: bold; font-size: 14px;">UI/UX</span>
-                <h2 style="margin: 10px 0;">IndoLearn</h2>
-                <p>An educational dashboard concept featuring clean bento-box layouts and progress tracking.</p>
-                <a href="#" style="color: var(--accent); text-decoration: none; font-weight: bold; display: block; margin-top: 20px;">View Live →</a>
-            </div>
-            
-            <div class="card" style="grid-column: span 3;">
-                <span style="color: var(--accent); font-weight: bold; font-size: 14px;">02. AI Integration</span>
-                <h2 style="margin: 10px 0;">Nexora AI</h2>
-                <p>A smart learning assistant that solves academic problems via image recognition. Integrated with advanced Vision-Language APIs to transform raw images into step-by-step pedagogical solutions in under 3 seconds.</p>
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
-                    <div style="font-size: 12px; color: var(--sub-text); border: 1px solid var(--border); padding: 5px 10px; border-radius: 20px;">React • Vision API • Modern CSS</div>
-                    <a href="https://mihirkamat03.github.io/NexoraAI/" target="_blank" style="color: var(--accent); text-decoration: none; font-weight: bold;">View Live →</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <span style="color: var(--accent); font-weight: bold; font-size: 14px;">Development</span>
-                <h2 style="margin: 10px 0;">Portfolio 2026</h2>
-                <p>The very site you are looking at—built for speed, featuring glassmorphism and modern CSS Grid architecture.</p>
-                <a href="https://github.com/mihirkamat03/portfolio" target="_blank" style="color: var(--accent); text-decoration: none; font-weight: bold; display: block; margin-top: 20px;">GitHub Repo →</a>
-            </div>
-
-            <div class="card" style="grid-column: span 2;">
-                <span style="color: var(--accent); font-weight: bold; font-size: 14px;">Mobile App</span>
-                <h2 style="margin: 10px 0;">IndoBooks App</h2>
-                <p>A comprehensive reading platform designed with a focus on UI/UX, deep space aesthetics, and seamless navigation.</p>
-                <div style="margin-top: 20px; font-size: 12px; color: var(--sub-text); border: 1px solid var(--border); padding: 5px 10px; border-radius: 20px; display: inline-block;">HTML • CSS • JS</div>
-            </div>
-
-        </div>
-    </div>
-    
-    <footer class="footer">
-        <p>© 2026 Mihir Kamat. Built with precision.</p>
-    </footer>
-    
-    <script>
-        setTimeout(() => { document.querySelector('.reveal').classList.add('active'); }, 100);
-    </script>
+  <script src="projects-data.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
