@@ -1,59 +1,48 @@
-# 🚀 Mihir Kamat | Portfolio 2026
+# Mihir Kamat — Portfolio
 
-A high-performance, responsive portfolio showcasing the intersection of **Frontend Development**, **UI/UX Design**, and **AI Integration**. This site is built with a focus on modern design trends like **Bento Grids**, **Glassmorphism**, and **Interactive Micro-animations**.
+A fast, responsive developer portfolio showcasing full-stack platforms, applied AI systems, security tools, and interactive 3D web interfaces.
 
-<img src="preview/ss1.PNG" alt="Project Screenshots" width="400">
-
----
-
-## ✨ Key Projects
-
-### 🍔 QuickBite
-* **Description**: A high-performance digital cafeteria ecosystem that eliminates campus congestion by integrating secure student verification with real-time queue orchestration and zero-latency order tracking.
-* **Tech Stack**: HTML5 • CSS3 (Glassmorphism) • Vanilla JavaScript (ES6+) • Firebase Realtime Database • Firebase Authentication • LocalStorage API
-* **Innovation**: Engineered a hybrid state management system merging LocalStorage with Firebase to ensure zero-latency cart interactions and seamless cross-device persistence.
-
-### 🧠 NexoraAI
-* **Description**: A smart learning assistant that solves academic problems via image recognition.
-* **Tech Stack**: React, Vision-Language APIs, CSS Mesh Gradients.
-* **Innovation**: Integrated OCR to transform raw images into step-by-step pedagogical solutions in under 3 seconds.
-
-### 📘 IndoLearn Dashboard
-* **Description**: An educational dashboard concept featuring clean bento-box layouts and progress tracking.
-* **Tech Stack**: HTML5, Modern CSS (Grid/Flexbox), Chart.js.
-* **Innovation**: Real-time student analytics visualized through a modular, adaptive interface.
+**Live Site:** https://mihirkamat03.github.io/portfolio/
 
 ---
 
-## 🎨 Design System
+## Highlights
 
-
-
-This portfolio follows a strict 2026 design language:
-* **Layout**: Modular Bento Grid for clean information hierarchy.
-* **Depth**: Frosted-glass components using `backdrop-filter: blur()`.
-* **Interactivity**: High-performance custom cursor following the `.animate()` API for smooth 60fps movement.
-* **Theme**: Fully integrated Dark Mode with persistent `localStorage` states.
+- **Luminous Aurora Design System**: Deep obsidian canvas (`#05050a`) with animated ambient aurora glows, radial dot-grid backdrop, and `Space Grotesk` + `Plus Jakarta Sans` + `JetBrains Mono` typography.
+- **Interactive Motion**: Cursor-tracking radial spotlight glows across cards, staggered `IntersectionObserver` scroll-reveal animations, floating cutout portrait, and `prefers-reduced-motion` support.
+- **Project Catalog & Detail Drawer**: Searchable, category-filtered project explorer (`AI & ML`, `Full-Stack`, `Hackathons`, `Security`, `Frontend & 3D`) with a keyboard-accessible slide-over detail drawer.
+- **Resume & Achievements**: Direct PDF resume (`Mihir_Kamat_Resume.pdf`), TSEC Computer Engineering profile (CGPA 9.11), and hackathon leadership highlights.
 
 ---
 
-## 🛠️ Tech Stack
+## Featured Projects
 
-| Category | Technology |
+- **Logithon** — Ambient agentic connectivity layer for B2B logistics bridging MSME exporters and LSPs across Email, WhatsApp, and Excel (`React 19`, `TypeScript`, `FastAPI`, `SQLModel`).
+- **AEGIS** — Mobile threat intelligence & privacy monitoring system correlating Android permissions and OSINT feeds (`Android Java`, `FastAPI`, `PostgreSQL`).
+- **PARITY** — Post-translation textbook integrity engine comparing vernacular textbooks against NCERT chapters (`React 19`, `Three.js`, `GSAP`, `Recharts`).
+- **CareGrid** — Full-stack healthcare & clinic management platform with 3D landing, live queue tracker, and AI voice prescriptions (`React 19`, `Three.js`, `Express 5`, `MongoDB`, `Firebase`).
+- **AlignMe**, **Chatter**, **IntelliTitle**, **ResilienceOS**, **SkillBridge**, **Nagrik Marg**, **Neighbourly**, **ForgeATS**, **LuminaPath**, **NexoraAI**, **QuickBite**, **Klarity**, **We Right**, and **PlayStation 5 UI**.
+
+---
+
+## Structure
+
+| File | Purpose |
 | :--- | :--- |
-| **Frontend** | HTML5, CSS3 (SCSS), JavaScript (ES6+) |
-| **Animation** | Keyframes, Web Animations API |
-| **AI/API** | Vision API, Google Gemini API Bridge |
-| **Deployment** | GitHub Pages / Vercel |
+| `index.html` | 10-section home showcase (Hero, Tech Marquee, Featured Work, Focus, Hackathons, More Projects, Workflow, Stack, Education & Achievements, CTA) |
+| `my projects.html` | Searchable & category-filterable project catalog |
+| `about.html` | Background, TSEC education, achievements, and technical stack matrix |
+| `contact.html` | Direct contact details, resume download, and interactive `mailto:` form |
+| `projects-data.js` | Structured project dataset |
+| `style.css` | Design tokens, aurora theme, responsive grid, and drawer styles |
+| `script.js` | Card rendering, filtering, search, cursor spotlight, scroll reveal, and drawer logic |
+| `Mihir_Kamat_Resume.pdf` | Resume PDF |
 
 ---
 
-📩 Contact & Socials
+## Contact
 
-Email: kamatmihir.cse@gmail.com
-
-Phone: +91 7021296177
-
-LinkedIn: https://www.linkedin.com/in/mihirkamat/
-
-Portfolio: https://mihirkamat03.github.io/portfolio/
+- **Email:** kamatmihir.cse@gmail.com
+- **Phone:** +91 70212 96177
+- **LinkedIn:** https://www.linkedin.com/in/mihirkamat/
+- **GitHub:** https://github.com/mihirkamat03
