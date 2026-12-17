@@ -464,10 +464,13 @@ main {
 
 .hero-portrait {
   width: 100%;
-  max-width: 480px;
+  max-width: 460px;
   height: auto;
-  object-fit: contain;
+  object-fit: cover;
+  border-radius: 28px;
   transform-origin: center center;
+  -webkit-mask-image: radial-gradient(ellipse 88% 88% at 50% 48%, black 65%, transparent 100%);
+  mask-image: radial-gradient(ellipse 88% 88% at 50% 48%, black 65%, transparent 100%);
   filter: drop-shadow(0 24px 40px rgba(0, 0, 0, 0.65));
   animation: portraitFloat 6s ease-in-out infinite;
 }
